@@ -35,3 +35,6 @@
 
 #Ignore simplecov test results
 /simplecov
+coverage/.resultset.json
+coverage/index.html
+coverage/.resultset.json

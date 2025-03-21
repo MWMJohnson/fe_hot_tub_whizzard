@@ -2,7 +2,6 @@
 <nav class="navbar">
   <div class="nav-left">
     <% if current_user %>
-      <%= link_to "Result History", user_results_path(current_user), class: "nav-button" %>
       <%= form_tag logout_path, method: :delete, class: "logout-form" do %>
         <%= submit_tag "Log Out", class: "nav-button" %>
       <% end %>

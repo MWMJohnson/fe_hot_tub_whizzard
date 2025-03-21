@@ -10,9 +10,24 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_03_21_134048) do
+ActiveRecord::Schema[8.0].define(version: 2025_03_21_153624) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
+
+  create_table "user_results", force: :cascade do |t|
+    t.integer "total_hardness"
+    t.integer "total_chlorine"
+    t.integer "free_chlorine"
+    t.integer "bromine"
+    t.integer "total_alkalinity"
+    t.integer "cyanuric_acid"
+    t.integer "ph"
+    t.integer "gallons_of_water"
+    t.bigint "user_id", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["user_id"], name: "index_user_results_on_user_id"
+  end
 
   create_table "users", force: :cascade do |t|
     t.string "first_name"
@@ -23,4 +38,6 @@ ActiveRecord::Schema[8.0].define(version: 2025_03_21_134048) do
     t.datetime "updated_at", null: false
     t.index "lower((email)::text)", name: "index_users_on_lower_email", unique: true
   end
+
+  add_foreign_key "user_results", "users"
 end

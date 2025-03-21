@@ -1,0 +1,46 @@
+<h1 class="header-title"> Welcome to Hot Tub Whizzard </h1>
+
+
+<%= form_with(url: results_path, method: :post, class: "results-form") do |form| %>
+  <div class="form-group">
+    <%= form.label :total_hardness, "Total Hardness" %>
+    <%= form.number_field :total_hardness, placeholder: "Enter total hardness", class: "form-input" %>
+  </div>
+
+  <div class="form-group">
+    <%= form.label :total_chlorine, "Total Chlorine" %>
+    <%= form.number_field :total_chlorine, placeholder: "Enter total chlorine", class: "form-input" %>
+  </div>
+
+  <div class="form-group">
+    <%= form.label :free_chlorine, "Free Chlorine" %>
+    <%= form.number_field :free_chlorine, placeholder: "Enter free chlorine", class: "form-input" %>
+  </div>
+
+  <div class="form-group">
+    <%= form.label :bromine, "Bromine" %>
+    <%= form.number_field :bromine, placeholder: "Enter bromine level", class: "form-input" %>
+  </div>
+
+  <div class="form-group">
+    <%= form.label :total_alkalinity, "Total Alkalinity" %>
+    <%= form.number_field :total_alkalinity, placeholder: "Enter total alkalinity", class: "form-input" %>
+  </div>
+
+  <div class="form-group">
+    <%= form.label :cyanuric_acid, "Cyanuric Acid" %>
+    <%= form.number_field :cyanuric_acid, placeholder: "Enter cyanuric acid", class: "form-input" %>
+  </div>
+
+  <div class="form-group">
+    <%= form.label :ph, "pH" %>
+    <%= form.number_field :ph, placeholder: "Enter pH level", class: "form-input" %>
+  </div>
+
+  <div class="form-group">
+    <%= form.label :gallons_of_water, "Gallons of Water (optional)" %>
+    <%= form.number_field :gallons_of_water, placeholder: "Enter gallons of water", class: "form-input" %>
+  </div>
+
+  <%= form.submit "Submit Results", class: "submit-btn" %>
+<% end %>

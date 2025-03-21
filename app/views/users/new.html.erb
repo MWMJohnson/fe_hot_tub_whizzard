@@ -1,0 +1,18 @@
+<%= form_with model: @user, url: signup_path, method: :post, class: "user-form" do |f| %>
+  <%= f.label :first_name, "First Name" %>
+  <%= f.text_field :first_name, placeholder: "Enter your first name", class: "form-input" %>
+
+  <%= f.label :last_name, "Last Name" %>
+  <%= f.text_field :last_name, placeholder: "Enter your last name", class: "form-input" %>
+
+  <%= f.label :email, "Email" %>
+  <%= f.email_field :email, required: true, placeholder: "Enter your email", class: "form-input" %>
+
+  <%= f.label :password, "Password" %>
+  <%= f.password_field :password, placeholder: "Enter your password", class: "form-input" %>
+
+  <%= f.submit "Create User", class: "submit-btn" %>
+<% end %>
+
+
+

@@ -52,7 +52,7 @@ group :development, :test do
 
   # RSpec for testing
   gem "pry"
-  gem 'rspec-rails', '~> 6.0'
+  gem 'rspec-rails', '~> 8.0'
   gem "capybara", "~> 3.29"
   gem "rubocop"
   gem "orderly"
